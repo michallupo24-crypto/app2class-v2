@@ -134,7 +134,7 @@ const FlashcardsMode = ({ profile, assignmentId, onBack }: Props) => {
 
   return (
     <StudioModeWrapper title="Flashcards" description="כרטיסיות שינון אוטומטיות מהחומר" icon={<Layers className="h-6 w-6 text-success" />} onBack={onBack}>
-      <input type="file" ref={fileRef} accept=".pdf,.pptx,.docx,.txt" className="hidden" onChange={handleFileImport} />
+      <input type="file" ref={fileRef} accept=".pdf,.pptx,.docx,.odt,.rtf,.txt,.md" className="hidden" onChange={handleFileImport} />
 
       {!assignmentId ? (
         <Card className="border-warning/30 bg-warning/5">

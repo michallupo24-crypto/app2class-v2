@@ -631,7 +631,7 @@ const TasksPage = () => {
                 <input
                   ref={fileRef}
                   type="file"
-                  accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.jpg,.jpeg,.png,.gif,.mp4,.zip"
+                  accept=".pdf,.docx,.pptx,.xls,.xlsx,.odt,.rtf,.csv,.txt,image/*,.heic,.heif,.mp4,.zip"
                   className="hidden"
                   onChange={handleFileChange}
                 />

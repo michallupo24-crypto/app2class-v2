@@ -103,7 +103,7 @@ const FolderScanMode = ({ profile, assignmentId, onBack }: Props) => {
 
   return (
     <StudioModeWrapper title="סריקת תיקייה (AI)" description="הפיכת מצגות וקבצי PDF מהתיקייה הכיתתית למשימה" icon={<Folders className="h-6 w-6 text-accent" />} badge="AI" onBack={onBack}>
-      <input type="file" ref={fileRef} accept=".pdf,.pptx,.ppt,.docx,.doc,.txt" className="hidden" onChange={handleUpload} />
+      <input type="file" ref={fileRef} accept=".pdf,.pptx,.docx,.odt,.rtf,.txt,.md" className="hidden" onChange={handleUpload} />
 
       <div className="space-y-4">
         <Card>
