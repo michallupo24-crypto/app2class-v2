@@ -13,7 +13,7 @@ import {
 import type { UserProfile } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
-import { openStoredFile } from "@/lib/privateFiles";
+import FilePreview from "@/components/FilePreview";
 import { parseQuizAnswers, type QuizAnswer } from "@/lib/quizAnswers";
 import { displayName } from "@/lib/displayName";
 import { analyzeQuestions } from "@/lib/questionAnalytics";
@@ -450,9 +450,7 @@ const AnswersSection = ({ row: r }: { row: Row }) => {
   }
   if (r.fileUrl) {
     blocks.push(
-      <Button key="file" variant="outline" size="sm" className="gap-1.5" onClick={() => openStoredFile(r.fileUrl!)}>
-        <FileText className="h-4 w-4" /> פתח קובץ מצורף
-      </Button>,
+      <FilePreview key="file" stored={r.fileUrl} />,
     );
   }
   if (blocks.length === 0) {

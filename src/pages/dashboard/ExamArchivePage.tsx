@@ -153,7 +153,7 @@ const ExamArchivePage = () => {
                 </div>
                 <Input placeholder="כותרת (למשל: בגרות קיץ תשפ״ג מועד א׳)" value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} />
                 <Input placeholder="נושאים (אופציונלי, מופרד בפסיקים)" value={form.topic} onChange={(e) => setForm({ ...form, topic: e.target.value })} />
-                <Input type="file" accept=".pdf,image/*" onChange={(e) => setFile(e.target.files?.[0] || null)} />
+                <Input type="file" accept=".pdf,image/*,.heic,.heif" onChange={(e) => setFile(e.target.files?.[0] || null)} />
                 <Button onClick={upload} className="w-full gap-2" disabled={uploading}>
                   {uploading ? <Loader2 className="h-4 w-4 animate-spin" /> : null}
                   {uploading ? "מעלה..." : "העלה לארכיון"}
